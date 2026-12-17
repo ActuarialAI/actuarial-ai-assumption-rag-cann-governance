@@ -126,7 +126,7 @@ Run these commands whenever input data, model seeds, or features change to regen
 .venv/bin/python scripts/inspect_all_models_slices_trainset.py
 
 # 2. Verify JSONL and Markdown slice records match without numeric drift
-.venv/bin/python scripts/verify_slice_artifacts.py
+scripts/verify_slice_artifacts.py
 
 # 3. Query filtered slice records (human-readable summary)
 .venv/bin/python scripts/query_slice_records.py --split test --credibility-tier low_credibility_watch
