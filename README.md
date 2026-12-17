@@ -189,3 +189,10 @@ The `src/rag/` layer adds grounded prose lookup over `data/corpus/` while keepin
 ```bash
 python -m scripts.query_governance_rag "How does ASOP 56 address model governance?"
 python -m scripts.query_governance_rag "Show low_credibility_watch slices" --json
+
+### Testing
+
+Run the unit and CLI integration test suite from the repository root (`tests/conftest.py` adds the project root to `sys.path` automatically):
+
+```bash
+pytest -v
