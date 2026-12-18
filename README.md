@@ -17,11 +17,13 @@ An end-to-end Actuarial AI showcase repository building on **Project 1** (`annui
 
 ---
 
-## 2. Repository Structure
+## Repository Structure
 
 ```text
 actuarial-ai-assumption-rag-cann-governance/
+├── LICENSE
 ├── README.md
+├── .gitignore
 ├── data/
 │   ├── corpus/
 │   │   ├── asop56_naic_governance_notes.md
@@ -35,11 +37,18 @@ actuarial-ai-assumption-rag-cann-governance/
 │   ├── lapse_model_validation_report.md
 │   └── model_governance_signoff.md
 ├── scripts/
-│   ├── inspect_all_models_slices_trainset.py
-│   ├── verify_slice_artifacts.py
-│   ├── query_slice_records.py
+│   ├── check_ae_calibration.py
+│   ├── check_index_overlapping.py
+│   ├── compare_models_ae.py
 │   ├── generate_validation_report.py
-│   └── train_test_slice_diagnostic.py
+│   ├── inspect_all_models_slices_fullset.py
+│   ├── inspect_all_models_slices_trainset.py
+│   ├── inspect_all_models_slices_trainset_before_RAG.py
+│   ├── Inspect_Model_DynamicLapseGLM__receive.py
+│   ├── query_governance_rag.py
+│   ├── query_slice_records.py
+│   ├── train_test_slice_diagnostic.py
+│   └── verify_slice_artifacts.py
 └── src/
     ├── actuarial/
     │   └── math_router.py
@@ -55,7 +64,6 @@ actuarial-ai-assumption-rag-cann-governance/
         ├── cann_model.py
         ├── glm_model.py
         └── lgbm_model.py
-```
 
 ---
 
@@ -196,3 +204,7 @@ Run the unit and CLI integration test suite from the repository root (`tests/con
 
 ```bash
 pytest -v
+
+## Showcase & Non-Advisory Notice
+
+This repository is a public portfolio demonstration of dynamic lapse modeling, `A/E` slice governance, and RAG-assisted assumption lookup. All tracked datasets and slices are synthetic (reproducible with `seed=42`), and the reference notes in `data/corpus/` summarize public governance concepts and general GMWB mechanics for demonstration only. Nothing here constitutes formal actuarial advice, pricing/reserving sign-off, legal guidance, or carrier policy terms. Licensed under the MIT License (`LICENSE`).
