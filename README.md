@@ -49,23 +49,24 @@ actuarial-ai-assumption-rag-cann-governance/
 │   ├── query_slice_records.py
 │   ├── train_test_slice_diagnostic.py
 │   └── verify_slice_artifacts.py
-└── src/
-    ├── actuarial/
-    │   └── math_router.py
-    ├── data/
-    │   ├── __init__.py
-    │   ├── splits.py
-    │   └── synthetic_panel.py
-    ├── features/
-    │   ├── __init__.py
-    │   └── lapse_features.py
-    └── models/
-        ├── __init__.py
-        ├── cann_model.py
-        ├── glm_model.py
-        └── lgbm_model.py
-
----
+├── src/
+│   ├── actuarial/
+│   │   └── math_router.py
+│   ├── data/
+│   │   ├── __init__.py
+│   │   ├── splits.py
+│   │   └── synthetic_panel.py
+│   ├── features/
+│   │   ├── __init__.py
+│   │   └── lapse_features.py
+│   └── models/
+│       ├── __init__.py
+│       ├── cann_model.py
+│       ├── glm_model.py
+│       └── lgbm_model.py
+└── tests/
+    ├── conftest.py
+    └── test_rag_pipeline.py
 
 ## 3. Architecture Overview
 
